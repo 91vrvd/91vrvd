@@ -11,7 +11,7 @@
 | [空白桌面演示](https://github.com/91vrvd/desktop-demo) | 桌面风格交互网页演示，仅保留空白展示内容 | [在线预览](https://91vrvd.github.io/desktop-demo/) · [查看代码](https://github.com/91vrvd/desktop-demo) |
 | [帧留 Framekeep](https://github.com/91vrvd/framekeep) | 浏览器本地 60 帧视频检测与抖音 60fps CFR 导出工作台 | [在线使用](https://91vrvd.github.io/framekeep/) · [查看代码](https://github.com/91vrvd/framekeep) |
 | [三星计算器](https://github.com/91vrvd/samsung-calculator-ios) | 离线 iPhone 流水计算器，支持普通话播报、历史标注与单位换算 | [查看代码](https://github.com/91vrvd/samsung-calculator-ios) |
-| [青译翻译](https://github.com/91vrvd/qingyi) | iPhone 本机翻译原型，支持屏幕画中画、智能镜头与语音字幕 | [查看代码](https://github.com/91vrvd/qingyi) |
+| [青译翻译](https://github.com/91vrvd/qingyi) | iPhone 本机翻译原型，支持屏幕画中画、智能镜头与语音字幕 | [查看代码](https://github.com/91vrvd/qingyi) · [在线播放](https://91vrvd.github.io/qingyi/) |
 | [给生活的答案](https://github.com/91vrvd/answers-for-life) | 在手机上回答问题，保存成图片或 Word | [在线查看](https://91vrvd.github.io/answers-for-life/) |
 | [空气吉他](https://github.com/91vrvd/vibe-air-guitar) | 用摄像头手势选和弦，跟着伴奏弹奏 | [在线查看](https://91vrvd.github.io/vibe-air-guitar/) |
 | [U 卡对比百科](https://github.com/91vrvd/ucards-compare) | 对比消费卡的费用和申请条件 | [在线查看](https://91vrvd.github.io/ucards-compare/) |
@@ -22,7 +22,7 @@
 - **Desktop Demo:** A blank interactive desktop-style web demo. [Live Demo](https://91vrvd.github.io/desktop-demo/) · [Source](https://github.com/91vrvd/desktop-demo)
 - **Framekeep:** Browser-local 60fps video analyzer and Douyin 60fps CFR export workbench. [Open App](https://91vrvd.github.io/framekeep/) · [Source](https://github.com/91vrvd/framekeep)
 - **Samsung-style Calculator:** An offline iPhone calculator with a running history, Mandarin voice feedback, and unit conversion. [Source](https://github.com/91vrvd/samsung-calculator-ios)
-- **Qingyi Translate:** An iPhone translation prototype with picture-in-picture screen translation, smart lens, and speech subtitles. [Source](https://github.com/91vrvd/qingyi)
+- **Qingyi Translate:** An iPhone translation prototype with picture-in-picture screen translation, smart lens, and speech subtitles. [Source](https://github.com/91vrvd/qingyi) · [Watch Video](https://91vrvd.github.io/qingyi/)
 - **Answers for Life:** A question book that saves answers on your device. [Live Demo](https://91vrvd.github.io/answers-for-life/)
 - **Vibe Air Guitar:** Play along with accompaniment by choosing chords through camera-based hand gestures. [Live Demo](https://91vrvd.github.io/vibe-air-guitar/)
 - **U Card Compare:** A comparison of payment cards, fees, and eligibility. [Live Demo](https://91vrvd.github.io/ucards-compare/)
