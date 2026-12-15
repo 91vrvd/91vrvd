@@ -8,7 +8,7 @@
 
 | 名称 | 做了什么 | 入口 |
 | --- | --- | --- |
-| [Coda Studio](https://github.com/91vrvd/Coda) | 原生 macOS / iOS 多平台音乐客户端增强版（Fork 自 Wow-CaiCai/Coda）：38 套专业音效与无极变调、Folia 19 套动态歌词与投屏、K 歌录音棚、高潮速听连播与全平台收藏歌单 | [下载安装包](https://github.com/91vrvd/Coda/releases) · [查看代码](https://github.com/91vrvd/Coda) |
+| [Coda 7obu 增强版](https://github.com/91vrvd/Coda) | 原生 macOS / iOS 多平台音乐客户端增强版（Fork 自 Wow-CaiCai/Coda）：38 套专业音效与无极变调、Folia 19 套动态歌词与投屏、K 歌录音棚、高潮速听连播与全平台收藏歌单 | [下载安装包](https://github.com/91vrvd/Coda/releases) · [查看代码](https://github.com/91vrvd/Coda) |
 | [空白桌面演示](https://github.com/91vrvd/desktop-demo) | 桌面风格交互网页演示，仅保留空白展示内容 | [在线预览](https://91vrvd.github.io/desktop-demo/) · [查看代码](https://github.com/91vrvd/desktop-demo) |
 | [帧留 Framekeep](https://github.com/91vrvd/framekeep) | 浏览器本地 60 帧视频检测与抖音 60fps CFR 导出工作台 | [在线使用](https://91vrvd.github.io/framekeep/) · [查看代码](https://github.com/91vrvd/framekeep) |
 | [三星计算器](https://github.com/91vrvd/samsung-calculator-ios) | 离线 iPhone 流水计算器，支持普通话播报、历史标注与单位换算 | [查看代码](https://github.com/91vrvd/samsung-calculator-ios) |
@@ -20,7 +20,7 @@
 
 ## English
 
-- **Coda Studio:** Enhanced native SwiftUI music client for macOS & iOS (fork of Wow-CaiCai/Coda) featuring 38 Pro DSP presets & stepless varispeed pitch compensation, 19 offline Folia kinetic lyric stages & TV casting, rebuilt Karaoke Studio, Chorus-Surfing Auto-Play, and Unified Cross-Platform Collection. [Releases](https://github.com/91vrvd/Coda/releases) · [Source](https://github.com/91vrvd/Coda)
+- **Coda 7obu Enhanced (Coda 7obu 增强版):** Enhanced native SwiftUI music client for macOS & iOS (fork of Wow-CaiCai/Coda) featuring 38 Pro DSP presets & stepless varispeed pitch compensation, 19 offline Folia kinetic lyric stages & TV casting, rebuilt Karaoke Studio, Chorus-Surfing Auto-Play, and Unified Cross-Platform Collection. [Releases](https://github.com/91vrvd/Coda/releases) · [Source](https://github.com/91vrvd/Coda)
 - **Desktop Demo:** A blank interactive desktop-style web demo. [Live Demo](https://91vrvd.github.io/desktop-demo/) · [Source](https://github.com/91vrvd/desktop-demo)
 - **Framekeep:** Browser-local 60fps video analyzer and Douyin 60fps CFR export workbench. [Open App](https://91vrvd.github.io/framekeep/) · [Source](https://github.com/91vrvd/framekeep)
 - **Samsung-style Calculator:** An offline iPhone calculator with a running history, Mandarin voice feedback, and unit conversion. [Source](https://github.com/91vrvd/samsung-calculator-ios)
