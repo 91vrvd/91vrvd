@@ -18,6 +18,10 @@
 | [U 卡对比百科](https://github.com/91vrvd/ucards-compare) | 对比消费卡的费用和申请条件 | [在线查看](https://91vrvd.github.io/ucards-compare/) |
 | [新电脑配置助手](https://github.com/91vrvd/ai-setup-hub) | 整理新电脑安装常用工具的步骤 | [查看代码](https://github.com/91vrvd/ai-setup-hub) |
 
+## ❤️ 赞助支持与专属定制
+
+如果我的开源项目帮到了你，欢迎通过 **[爱发电 (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** 请我喝瓶快乐水（小太阳 ¥5）或咖啡（大太阳 ¥20）；如需设备深度优化或 1 对 1 专属功能定制，也可直接拍 **专属定制（¥100）** 或 **自选金额** 支持并私信沟通。
+
 ## English
 
 - **Coda 7obu Enhanced (Coda 7obu 增强版):** Enhanced native SwiftUI music client for macOS & iOS (fork of Wow-CaiCai/Coda) featuring 38 Pro DSP presets & stepless varispeed pitch compensation, 19 offline Folia kinetic lyric stages & TV casting, rebuilt Karaoke Studio, Chorus-Surfing Auto-Play, and Unified Cross-Platform Collection. [Releases](https://github.com/91vrvd/Coda/releases) · [Source](https://github.com/91vrvd/Coda)
@@ -29,3 +33,7 @@
 - **Vibe Air Guitar:** Play along with accompaniment by choosing chords through camera-based hand gestures. [Live Demo](https://91vrvd.github.io/vibe-air-guitar/)
 - **U Card Compare:** A comparison of payment cards, fees, and eligibility. [Live Demo](https://91vrvd.github.io/ucards-compare/)
 - **AI Setup Hub:** Setup steps for a new computer. [Source](https://github.com/91vrvd/ai-setup-hub)
+
+### ❤️ Sponsor & Custom Development
+
+Support ongoing open-source work or request 1-on-1 device optimization & custom feature development on **[Afdian (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** (¥5 Small Sun · ¥20 Big Sun · ¥100 Custom Dev · Custom Amount).
