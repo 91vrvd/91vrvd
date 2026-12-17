@@ -20,7 +20,7 @@
 
 ## ❤️ 赞助支持与专属定制
 
-如果我的开源项目帮到了你，欢迎通过 **[爱发电 (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** 请我喝瓶快乐水（小太阳 ¥5）或咖啡（大太阳 ¥20）；如需设备深度优化或 1 对 1 专属功能定制，也可直接拍 **专属定制（¥100）** 或 **自选金额** 支持并私信沟通。
+如果我的开源项目帮到了你，欢迎通过 **[爱发电 (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** 请我喝瓶快乐水（小太阳 ¥5）或咖啡（大太阳 ¥20）；支持固定方案（¥5 / ¥20 / ¥100）或 **自选金额自定义充值**；**凡打赏金额满 ¥100 及以上，均支持 1 对 1 单独定制功能与设备深度优化**（付款后爱发电私信沟通）。
 
 ## English
 
@@ -36,4 +36,4 @@
 
 ### ❤️ Sponsor & Custom Development
 
-Support ongoing open-source work or request 1-on-1 device optimization & custom feature development on **[Afdian (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** (¥5 Small Sun · ¥20 Big Sun · ¥100 Custom Dev · Custom Amount).
+Support ongoing open-source work or request 1-on-1 device optimization & custom feature development on **[Afdian (ifdian.net/a/91vrvd)](https://ifdian.net/a/91vrvd)** (¥5 Small Sun · ¥20 Big Sun · ¥100 Custom Dev · Custom Amount — any sponsorship ≥ ¥100 qualifies for 1-on-1 customization).
