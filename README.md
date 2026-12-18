@@ -8,7 +8,7 @@
 
 | 名称 | 做了什么 | 入口 |
 | --- | --- | --- |
-| [Coda 7obu 增强版](https://github.com/91vrvd/Coda) | 原生 macOS（Apple Silicon + Intel 通用）/ iOS 音乐客户端增强版（Fork 自 Wow-CaiCai/Coda）：38 套专业音效与无极变调、Folia 19 套动态歌词与投屏、K 歌录音棚、高潮速听连播、全平台收藏歌单、Apple Music 收缩底栏、智能车载蓝牙/CarPlay 歌词、纯净原版模式与 AltStore 自动更新源 | [下载 v1.2.1](https://github.com/91vrvd/Coda/releases/latest) · [AltStore 源](https://github.com/91vrvd/Coda/releases/latest/download/altstore.json) · [查看代码](https://github.com/91vrvd/Coda) |
+| [Coda 7obu 增强版](https://github.com/91vrvd/Coda) | 原生 macOS（Apple Silicon + Intel 通用）/ iOS 音乐客户端增强版（Fork 自 Wow-CaiCai/Coda）：38 套专业音效与对称保真无极变调、Metal 水波纹切歌与锁屏全屏封面、Folia 19 套动态歌词与投屏、双引擎听歌识曲与 AI 分轨、K 歌录音棚、高潮速听连播、全平台收藏歌单与全平台同步点红心、Apple Music / Safari 底栏实时歌词、智能车载蓝牙/CarPlay、纯净原版模式与 AltStore 自动更新源 | [下载 v1.3.0](https://github.com/91vrvd/Coda/releases/latest) · [AltStore 源](https://github.com/91vrvd/Coda/releases/latest/download/altstore.json) · [查看代码](https://github.com/91vrvd/Coda) |
 | [空白桌面演示](https://github.com/91vrvd/desktop-demo) | 桌面风格交互网页演示，仅保留空白展示内容 | [在线预览](https://91vrvd.github.io/desktop-demo/) · [查看代码](https://github.com/91vrvd/desktop-demo) |
 | [帧留 Framekeep](https://github.com/91vrvd/framekeep) | 浏览器本地 60 帧视频检测与抖音 60fps CFR 导出工作台 | [在线使用](https://91vrvd.github.io/framekeep/) · [查看代码](https://github.com/91vrvd/framekeep) |
 | [三星计算器](https://github.com/91vrvd/samsung-calculator-ios) | 离线 iPhone 流水计算器，支持普通话播报、历史标注与单位换算 | [查看代码](https://github.com/91vrvd/samsung-calculator-ios) |
@@ -24,7 +24,7 @@
 
 ## English
 
-- **Coda 7obu Enhanced (Coda 7obu 增强版):** Enhanced native SwiftUI music client for macOS Universal (Apple Silicon + Intel) & iOS (fork of Wow-CaiCai/Coda) featuring 38 Pro DSP presets & stepless varispeed pitch compensation, 19 offline Folia kinetic lyric stages & TV casting, rebuilt Karaoke Studio, Chorus-Surfing Auto-Play, Unified Cross-Platform Collection, Apple Music collapsible bottom bar, smart Car Bluetooth & CarPlay lyrics, Pure Vanilla Mode, and an official AltStore/SideStore source. [Download v1.2.1](https://github.com/91vrvd/Coda/releases/latest) · [AltStore Source](https://github.com/91vrvd/Coda/releases/latest/download/altstore.json) · [Source](https://github.com/91vrvd/Coda)
+- **Coda 7obu Enhanced (Coda 7obu 增强版):** Enhanced native SwiftUI music client for macOS Universal (Apple Silicon + Intel) & iOS (fork of Wow-CaiCai/Coda) featuring 38 Pro DSP presets & symmetric stepless varispeed pitch shifting, Metal water-ripple cover transitions & Vision full-screen Lock Screen framing, 19 offline Folia kinetic lyric stages & TV casting, dual-engine Song Recognition & upgraded AI Stems, rebuilt Karaoke Studio, Chorus-Surfing Auto-Play, Unified Cross-Platform Collection & Like Sync, live bottom-bar lyrics, smart Car Bluetooth & CarPlay, Pure Vanilla Mode, and an official AltStore/SideStore source. [Download v1.3.0](https://github.com/91vrvd/Coda/releases/latest) · [AltStore Source](https://github.com/91vrvd/Coda/releases/latest/download/altstore.json) · [Source](https://github.com/91vrvd/Coda)
 - **Desktop Demo:** A blank interactive desktop-style web demo. [Live Demo](https://91vrvd.github.io/desktop-demo/) · [Source](https://github.com/91vrvd/desktop-demo)
 - **Framekeep:** Browser-local 60fps video analyzer and Douyin 60fps CFR export workbench. [Open App](https://91vrvd.github.io/framekeep/) · [Source](https://github.com/91vrvd/framekeep)
 - **Samsung-style Calculator:** An offline iPhone calculator with a running history, Mandarin voice feedback, and unit conversion. [Source](https://github.com/91vrvd/samsung-calculator-ios)
