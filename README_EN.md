@@ -26,8 +26,8 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/Coda-CrossPlatform/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Win/Android</b></a> <sub>v1.6.0</sub><br>
 <sub>Standalone cross-platform music client (version-synced with Apple)</sub><br>
-<sub><b>Features:</b> 5-mode playback & quick playlist switcher · smart local Roaming & cross-script matching · 7obu AI Assistant & Settings search · <code>.codabackup</code> re-login-free backup (imports Apple backups) · LAN sync & cross-platform Listen Together · custom wallpaper · 3-scope Listening Report · AudioWorklet DSP · desktop lyrics · Android background playback</sub><br>
-<code>Windows 10/11 · Android 8.0+</code><br><br>
+<sub><b>Features:</b> 5-mode playback & quick playlist switcher · smart local Roaming & cross-script matching · mainstream Android TV 10-foot remote & living-room lyrics · 7obu AI Assistant & Settings search · <code>.codabackup</code> re-login-free backup (imports Apple backups) · LAN sync & cross-platform Listen Together · custom wallpaper · 3-scope Listening Report · AudioWorklet DSP · desktop lyrics · Android background playback</sub><br>
+<code>Windows 10/11 · Android 8.0+ · Android TV</code><br><br>
 <a href="https://github.com/91vrvd/Coda-CrossPlatform/blob/main/README_EN.md#downloads"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">Repo</a>
 </td>
 <td width="33%" valign="top">

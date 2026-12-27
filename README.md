@@ -26,8 +26,8 @@
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/Coda-CrossPlatform"><b>Coda 7obu 增强版 · Win/Android</b></a> <sub>v1.6.0</sub><br>
 <sub>独立维护的跨平台开源音乐客户端（与 Apple 端同号同步）</sub><br>
-<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · 桌面透明歌词 · Android 后台播控</sub><br>
-<code>Windows 10/11 · Android 8.0+</code><br><br>
+<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 主流 Android TV 大屏遥控与客厅全屏歌词 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · 桌面透明歌词 · Android 后台播控</sub><br>
+<code>Windows 10/11 · Android 8.0+ · Android TV</code><br><br>
 <a href="https://github.com/91vrvd/Coda-CrossPlatform#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">仓库</a>
 </td>
 <td width="33%" valign="top">
