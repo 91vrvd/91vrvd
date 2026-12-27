@@ -17,14 +17,14 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Apple</b></a> <sub>v1.6.0</sub><br>
+<a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Apple</b></a> <sub>v1.6.1</sub><br>
 <sub>Native iPhone / iPad / macOS music client (fork of Wow-CaiCai/Coda)</sub><br>
 <sub><b>Features:</b> 5-mode playback & quick playlist switcher · platform-aware Roaming 2.0 · 19 Folia kinetic lyric stages · 48kHz Karaoke & AI stems · pro pitch/varispeed & 38 DSP/10-band EQ · HD MV cinema · chorus preview · CarPlay & driving mode · Lock Screen & 120Hz widgets · 7obu AI Assistant · re-login-free backup · Listen Together</sub><br>
 <code>iOS · iPadOS · macOS</code><br><br>
 <a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md#downloads"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/Coda">Repo</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda-CrossPlatform/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Win/Android</b></a> <sub>v1.6.0</sub><br>
+<a href="https://github.com/91vrvd/Coda-CrossPlatform/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Win/Android</b></a> <sub>v1.6.1</sub><br>
 <sub>Standalone cross-platform music client (version-synced with Apple)</sub><br>
 <sub><b>Features:</b> 5-mode playback & quick playlist switcher · smart local Roaming & cross-script matching · mainstream Android TV 10-foot remote & living-room lyrics · 7obu AI Assistant & Settings search · <code>.codabackup</code> re-login-free backup (imports Apple backups) · LAN sync & cross-platform Listen Together · custom wallpaper · 3-scope Listening Report · AudioWorklet DSP · desktop lyrics · Android background playback</sub><br>
 <code>Windows 10/11 · Android 8.0+ · Android TV</code><br><br>
