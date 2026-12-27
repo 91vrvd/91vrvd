@@ -40,18 +40,18 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/qingyi/blob/main/README_EN.md"><b>Qingyi Translate</b></a><br>
+<a href="https://github.com/91vrvd/qingyi/blob/main/README_EN.md"><b>Qingyi Translate</b></a> <sub>v0.1.0</sub><br>
 <sub>On-device offline iPhone translator (Screen / Lens / Speech)</sub><br>
-<sub><b>Features:</b> ReplayKit screen translation with live PiP overlays · Smart Lens in-place image translation & native text selection · microphone/in-device bilingual PiP subtitles · dual offline engines (Google ML Kit & Apple Translation, 14 languages) · themes · widgets, Share Extension & Shortcuts</sub><br>
-<code>iOS</code><br><br>
-<a href="https://91vrvd.github.io/qingyi/"><b>Preview</b></a> · <a href="https://github.com/91vrvd/qingyi/blob/main/README_EN.md">Build from Source</a>
+<sub><b>Features:</b> ReplayKit screen translation with live PiP overlays · Smart Lens in-place image translation & native text selection · microphone/in-device bilingual PiP subtitles · dual offline engines (Google ML Kit & Apple Translation, 14 languages) · themes · widgets, Share Extension & Shortcuts · dynamic sideload App Group support</sub><br>
+<code>iOS 26.0+</code><br><br>
+<a href="https://github.com/91vrvd/qingyi/releases/latest"><b>Download IPA</b></a> · <a href="https://91vrvd.github.io/qingyi/">Preview</a> · <a href="https://github.com/91vrvd/qingyi/blob/main/README_EN.md">Repo</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/samsung-calculator-ios/blob/main/README_EN.md"><b>Samsung-Style Calculator</b></a><br>
+<a href="https://github.com/91vrvd/samsung-calculator-ios/blob/main/README_EN.md"><b>Samsung-Style Calculator</b></a> <sub>v1.2.0</sub><br>
 <sub>Ad-free, account-free, local-only tape calculator for iPhone</sub><br>
-<sub><b>Features:</b> Running formula history with exact decimals, direct negatives & iPhone-style percentages · frosted-glass menu for notes, subtotals & tap-to-continue · per-row color highlights & emoji/image-sampled badges · Mandarin voice readout · unit converter · light/dark glass UI · Xcode & SideStore build</sub><br>
-<code>iOS</code><br><br>
-<a href="https://github.com/91vrvd/samsung-calculator-ios/blob/main/README_EN.md"><b>Build from Source</b></a>
+<sub><b>Features:</b> Running formula history with exact decimals, direct negatives & iPhone-style percentages · continuous Chinese voice calculation & 1:1 metric ruler · frosted-glass menu for notes, subtotals & customizable tap-to-paste · per-row color highlights & emoji/image-sampled badges · Mandarin voice readout · unit converter · light/dark glass UI · Xcode & SideStore</sub><br>
+<code>iOS 16.0+</code><br><br>
+<a href="https://github.com/91vrvd/samsung-calculator-ios/releases/latest"><b>Download IPA</b></a> · <a href="https://github.com/91vrvd/samsung-calculator-ios/blob/main/README_EN.md">Repo</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/framekeep/blob/main/README_EN.md"><b>Framekeep</b></a><br>

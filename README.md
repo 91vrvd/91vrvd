@@ -40,18 +40,18 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/qingyi"><b>青译翻译</b></a><br>
+<a href="https://github.com/91vrvd/qingyi"><b>青译翻译</b></a> <sub>v0.1.0</sub><br>
 <sub>iPhone 本机离线翻译原型（屏幕 / 镜头 / 语音）</sub><br>
-<sub><b>功能：</b>ReplayKit 屏幕翻译与画中画实时译文 · 智能镜头截图原位译文与原生选字 · 麦克风/内录双语画中画字幕 · Google ML Kit 与苹果系统双离线引擎（14 语种）· 多套主题 · 小组件/分享扩展/快捷指令多入口</sub><br>
-<code>iOS</code><br><br>
-<a href="https://91vrvd.github.io/qingyi/"><b>在线预览</b></a> · <a href="https://github.com/91vrvd/qingyi">源码构建</a>
+<sub><b>功能：</b>ReplayKit 屏幕翻译与画中画实时译文 · 智能镜头截图原位译文与原生选字 · 麦克风/内录双语画中画字幕 · Google ML Kit 与苹果系统双离线引擎（14 语种）· 多套主题 · 小组件/分享扩展/快捷指令多入口 · 侧载动态 App Group 兼容</sub><br>
+<code>iOS 26.0+</code><br><br>
+<a href="https://github.com/91vrvd/qingyi/releases/latest"><b>下载 IPA</b></a> · <a href="https://91vrvd.github.io/qingyi/">在线预览</a> · <a href="https://github.com/91vrvd/qingyi">仓库</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/samsung-calculator-ios"><b>三星计算器</b></a><br>
+<a href="https://github.com/91vrvd/samsung-calculator-ios"><b>三星计算器</b></a> <sub>v1.2.0</sub><br>
 <sub>无广告、无账号、数据仅存本机的 iPhone 流水计算器</sub><br>
-<sub><b>功能：</b>完整算式历史与精确小数/负数/百分比计算 · 毛玻璃菜单备注、分段求和与历史续算 · 单行底色标注与表情/图片取色标记 · 普通话语音播报 · 常用单位换算 · 深浅色自适应 · 支持 Xcode 与 SideStore</sub><br>
-<code>iOS</code><br><br>
-<a href="https://github.com/91vrvd/samsung-calculator-ios"><b>源码构建</b></a>
+<sub><b>功能：</b>完整算式历史与精确小数/负数/百分比计算 · 连续中文语音计算与 1:1 标准尺子 · 毛玻璃菜单备注、分段求和与历史自定义粘贴续算 · 单行底色标注与表情/图片取色标记 · 普通话语音播报 · 常用单位换算 · 深浅色自适应 · 支持 Xcode 与 SideStore</sub><br>
+<code>iOS 16.0+</code><br><br>
+<a href="https://github.com/91vrvd/samsung-calculator-ios/releases/latest"><b>下载 IPA</b></a> · <a href="https://github.com/91vrvd/samsung-calculator-ios">仓库</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/framekeep"><b>帧留 Framekeep</b></a><br>
