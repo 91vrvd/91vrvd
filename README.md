@@ -31,11 +31,11 @@
 <a href="https://github.com/91vrvd/Coda-CrossPlatform#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">仓库</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/NX2Apple"><b>NX2Apple 增强版</b></a><br>
-<sub>macOS / Windows Switch 原生构建启动器（91vrvd Fork）</sub><br>
-<sub><b>功能：</b>保留上游免命令行构建与 iPhone/Mac 原生运行 · 新增局域网手机无线手柄（扫码直连、免装 App、四手柄模式、六轴体感与 HD 震动、8 人混接、9 套预设自定义布局）· 副厂蓝牙 Joy-Con (L) 识别与回中修复</sub><br>
-<code>macOS · iOS · Android</code><br><br>
-<a href="https://github.com/91vrvd/NX2Apple/blob/main/docs/FORK.md"><b>查看说明</b></a> · <a href="https://github.com/91vrvd/NX2Apple">仓库</a>
+<a href="https://github.com/91vrvd/NX2Apple"><b>NX2Apple 增强版</b></a> <sub>v1.5.7</sub><br>
+<sub>Mac / iPad / iPhone Switch 原生构建与无线手柄增强版（91vrvd Fork）</sub><br>
+<sub><b>功能：</b>同步上游 754 款游戏配置（含 82 款 Switch 2）· 内置无线手柄引擎（patches/0092）开箱即用 · Mac/iPad/iPhone 三端主机扫码与客厅大屏派对模式 · 手机/平板/电脑浏览器全端适配（全 9 套竖屏模板、iPad 贴边防拉伸、电脑键盘与 Web 手柄转发、六轴体感、HD 震动、8 人混接）· 内置副厂蓝牙 Joy-Con (L) 修复</sub><br>
+<code>macOS · iPadOS · iOS · Android · Web</code><br><br>
+<a href="https://github.com/91vrvd/NX2Apple/releases/latest"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/NX2Apple/blob/main/docs/FORK.md">说明</a> · <a href="https://github.com/91vrvd/NX2Apple">仓库</a>
 </td>
 </tr>
 <tr>

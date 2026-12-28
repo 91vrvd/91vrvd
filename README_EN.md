@@ -31,11 +31,11 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <a href="https://github.com/91vrvd/Coda-CrossPlatform/blob/main/README_EN.md#downloads"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">Repo</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/NX2Apple"><b>NX2Apple Enhanced</b></a><br>
-<sub>macOS / Windows Switch native builder & launcher (91vrvd Fork)</sub><br>
-<sub><b>Features:</b> Keeps upstream no-CLI Switch-on-iPhone/Mac build & run · adds LAN wireless phone gamepad (QR connect, no app install, 4 controller modes, 6-axis IMU & HD rumble, 8-player mixed play, 9 presets & custom layout) · third-party Bluetooth Joy-Con (L) compatibility fixes</sub><br>
-<code>macOS · iOS · Android</code><br><br>
-<a href="https://github.com/91vrvd/NX2Apple/blob/main/docs/FORK.md"><b>Overview</b></a> · <a href="https://github.com/91vrvd/NX2Apple">Repo</a>
+<a href="https://github.com/91vrvd/NX2Apple"><b>NX2Apple Enhanced</b></a> <sub>v1.5.7</sub><br>
+<sub>Native Switch builder and multi-device wireless gamepad fork for Mac / iPad / iPhone</sub><br>
+<sub><b>Features:</b> Synced with upstream v1.5.7 (754 game profiles / 82 Switch 2) · built-in wireless gamepad engine (patches/0092) out of the box · Mac/iPad/iPhone host hubs with TV big-QR party mode · phone, tablet & desktop browser controllers (9 portrait presets, iPad edge-grip anti-stretch, desktop keyboard & Web Gamepad API passthrough, 6-axis IMU, HD rumble, 8-player mixed play) · built-in third-party Joy-Con (L) fix</sub><br>
+<code>macOS · iPadOS · iOS · Android · Web</code><br><br>
+<a href="https://github.com/91vrvd/NX2Apple/releases/latest"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/NX2Apple/blob/main/docs/FORK.md">Overview</a> · <a href="https://github.com/91vrvd/NX2Apple">Repo</a>
 </td>
 </tr>
 <tr>
