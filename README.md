@@ -24,9 +24,9 @@
 <a href="https://github.com/91vrvd/Coda#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda">仓库</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda-CrossPlatform"><b>Coda 7obu 增强版 · Win/Android</b></a> <sub>v1.7.1</sub><br>
-<sub>独立维护的跨平台开源音乐客户端（与 Apple 端同号同步）</sub><br>
-<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 主流 Android TV 大屏遥控（高对比度焦点光环 + 手机扫码网页遥控/传音源）与 4 套 Folia 动态歌词 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · Windows 自定义在线缓存/下载目录与完整 SMTC · 分类设置侧栏 · Android 音频焦点与系统音量同步 · 云端同步与听歌报告 v2 · 桌面透明歌词 · Android 后台播控</sub><br>
+<a href="https://github.com/91vrvd/Coda-CrossPlatform"><b>Coda 7obu 增强版 · Win/Android</b></a> <sub>v1.7.2</sub><br>
+<sub>独立维护的跨平台开源音乐客户端（Windows 10/11、Android 手机/平板与 Android TV 全端适配）</sub><br>
+<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 完整内嵌 Mac/iOS 同源 Folia 19 套动态歌词与 6 套离线背景 · 重构 Apple TV 风格大屏遥控（不抢焦点 + 手机扫码键盘/4 页签网页遥控/传音源与 Cookie）· 苹果 4 大分组设置与手机端 Apple Music 风格界面 · 安卓本地字体/歌词图保存/识曲完整对齐 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · Windows 自定义在线缓存/下载目录与完整 SMTC · Android 音频焦点与系统音量同步 · 云端同步与听歌报告 v2 · 桌面透明歌词 · Android 后台播控</sub><br>
 <code>Windows 10/11 · Android 8.0+ · Android TV</code><br><br>
 <a href="https://github.com/91vrvd/Coda-CrossPlatform#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">仓库</a>
 </td>
