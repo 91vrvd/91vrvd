@@ -17,9 +17,9 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.0</sub><br>
+<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.1</sub><br>
 <sub>原生 iPhone / iPad / macOS 音乐客户端（基于 Wow-CaiCai/Coda）</sub><br>
-<sub><b>功能：</b>五模式播控与歌单快切 · 按平台精准聚合漫游 · Folia 19 套动态歌词 · 48kHz K 歌与 AI 分轨 · 专业调音与 38 套音效/10 段 EQ · 多平台高清 MV · 高潮速听 · 车载蓝牙音量真同步与 CarPlay · 锁屏与 120Hz 桌面小组件 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
+<sub><b>功能：</b>五模式播控与歌单快切 · 按平台精准聚合漫游 · Folia 19 套动态歌词 · 48kHz K 歌与 AI 分轨 · 专业调音与 38 套音效/10 段 EQ · 多平台高清 MV · 高潮速听 · 车载蓝牙音量真同步与 CarPlay · Folia 车机自动互联互控与蓝牙歌词开关 · 5.1 全景声主唱还原 · 锁屏与 iOS 16+ 120Hz 小组件 · 音乐库显示管理 · 歌曲过渡快切与音质体积浮层 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
 <code>iOS · iPadOS · macOS</code><br><br>
 <a href="https://github.com/91vrvd/Coda#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda">仓库</a>
 </td>
