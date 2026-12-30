@@ -17,16 +17,16 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.1</sub><br>
+<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.3</sub><br>
 <sub>原生 iPhone / iPad / macOS 音乐客户端（基于 Wow-CaiCai/Coda）</sub><br>
-<sub><b>功能：</b>五模式播控与歌单快切 · 按平台精准聚合漫游 · Folia 19 套动态歌词 · 48kHz K 歌与 AI 分轨 · 专业调音与 38 套音效/10 段 EQ · 多平台高清 MV · 高潮速听 · 车载蓝牙音量真同步与 CarPlay · Folia 车机自动互联互控与蓝牙歌词开关 · 5.1 全景声主唱还原 · 锁屏与 iOS 16+ 120Hz 小组件 · 音乐库显示管理 · 歌曲过渡快切与音质体积浮层 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
+<sub><b>功能：</b>五模式播控与歌单快切 · 按平台精准聚合漫游 · Folia 19 套动态歌词 · 48kHz K 歌与 AI 分轨 · 专业调音与 38 套音效/10 段 EQ · 多平台高清 MV · 高潮速听 · 车载蓝牙音量真同步与 CarPlay · Folia 车机自动互联互控与蓝牙歌词开关 · 5.1 全景声主唱还原 · 锁屏与 iOS 16+ 120Hz 暂停态播控小组件 · 歌单多选批量管理 · 音乐库显示管理 · Safari 极简底栏搜歌 · 歌曲过渡快切与音质体积浮层 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
 <code>iOS · iPadOS · macOS</code><br><br>
 <a href="https://github.com/91vrvd/Coda#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda">仓库</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda-CrossPlatform"><b>Coda 7obu 增强版 · Win/Android</b></a> <sub>v1.7.2</sub><br>
+<a href="https://github.com/91vrvd/Coda-CrossPlatform"><b>Coda 7obu 增强版 · Win/Android</b></a> <sub>v1.7.3</sub><br>
 <sub>独立维护的跨平台开源音乐客户端（Windows 10/11、Android 手机/平板与 Android TV 全端适配）</sub><br>
-<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 完整内嵌 Mac/iOS 同源 Folia 19 套动态歌词与 6 套离线背景 · 重构 Apple TV 风格大屏遥控（不抢焦点 + 手机扫码键盘/4 页签网页遥控/传音源与 Cookie）· 苹果 4 大分组设置与手机端 Apple Music 风格界面 · 安卓本地字体/歌词图保存/识曲完整对齐 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · Windows 自定义在线缓存/下载目录与完整 SMTC · Android 音频焦点与系统音量同步 · 云端同步与听歌报告 v2 · 桌面透明歌词 · Android 后台播控</sub><br>
+<sub><b>功能：</b>五模式播控与歌单快切 · 智能本地漫游与跨语言匹配 · 完整内嵌 Mac/iOS 同源 Folia 19 套动态歌词与 6 套离线背景（支持 70%–135% 播放页歌词字号调节）· Apple TV 风格柔白焦点与智能局域网识别手机扫码遥控/传音源与 Cookie · 苹果 4 大分组设置与手机端 Apple Music 风格界面 · 安卓本地字体/歌词图保存/识曲完整对齐 · 7obuAI 助手与设置搜索 · <code>.codabackup</code> 免重登备份（兼容导入 Apple 备份）· 局域网同步与跨端一起听 · 自定义壁纸 · 三维度听歌报告 · AudioWorklet 母带 DSP · Windows 自定义在线缓存/下载目录与完整 SMTC · Android 音频焦点与系统音量同步 · 云端同步与听歌报告 v2 · 桌面透明歌词 · Android 后台播控</sub><br>
 <code>Windows 10/11 · Android 8.0+ · Android TV</code><br><br>
 <a href="https://github.com/91vrvd/Coda-CrossPlatform#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda-CrossPlatform">仓库</a>
 </td>
