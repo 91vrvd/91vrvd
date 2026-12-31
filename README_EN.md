@@ -17,9 +17,9 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Apple</b></a> <sub>v1.7.3</sub><br>
+<a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md"><b>Coda 7obu Enhanced · Apple</b></a> <sub>v1.7.4</sub><br>
 <sub>Native iPhone / iPad / macOS music client (fork of Wow-CaiCai/Coda)</sub><br>
-<sub><b>Features:</b> 5-mode playback & quick playlist switcher · platform-aware Roaming 2.0 · 19 Folia kinetic lyric stages · 48kHz Karaoke & AI stems · pro pitch/varispeed & 38 DSP/10-band EQ · HD MV cinema · chorus preview · Car Bluetooth volume sync & CarPlay · Folia car auto-sync remote & BT lyrics toggle · 5.1 vocal downmix · Lock Screen & iOS 16+ widgets with paused controls · Playlist multi-select batch actions · Safari bar quick search · Library visibility · transition shortcut & quality sizes · cloud bidirectional sync · Listening Report v2 · re-login-free backup · Listen Together</sub><br>
+<sub><b>Features:</b> Cross-Platform Music Social (User search/Feed/Profiles/synced follows) · cross-platform cache reuse & batch Cache-to-Local · drag-to-reorder Audio & Lyrics Source Priority · A–Z index bar · Artist wordmark/Bio/Latest Release · workflow-first 8-category Settings & streamlined toolbar editor · iOS Control Center media suggestions · true full-bleed Folia 19 kinetic lyric stages · macOS speedups, click-through lyrics, trackpad micro-adjust, fullscreen Space & custom download folder · 5-mode playback & Roaming 2.0 · 48kHz Karaoke & AI stems · 38 DSP/10-band EQ · HD MV cinema · CarPlay & BT volume sync · 5.1 vocal downmix · cloud sync · Listening Report v2 · re-login-free backup · Listen Together</sub><br>
 <code>iOS · iPadOS · macOS</code><br><br>
 <a href="https://github.com/91vrvd/Coda/blob/main/README_EN.md#downloads"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/Coda">Repo</a>
 </td>
