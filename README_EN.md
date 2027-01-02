@@ -33,7 +33,7 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/NX2Apple"><b>NX2Apple Enhanced</b></a> <sub>v1.5.7</sub><br>
 <sub>Native Switch builder and multi-device wireless gamepad fork for Mac / iPad / iPhone</sub><br>
-<sub><b>Features:</b> Synced with upstream v1.5.7 (754 game profiles / 82 Switch 2) · built-in wireless gamepad engine (patches/0092) out of the box · Mac/iPad/iPhone host hubs with TV big-QR party mode · phone, tablet & desktop browser controllers (9 portrait presets, iPad edge-grip anti-stretch, desktop keyboard & Web Gamepad API passthrough, 6-axis IMU, HD rumble, 8-player mixed play) · built-in third-party Joy-Con (L) fix</sub><br>
+<sub><b>Features:</b> Synced with upstream v1.5.7 (754 game profiles / 82 Switch 2) · built-in wireless gamepad engine (patches/0092) · Mac/iPad/iPhone host hubs with TV big-QR party mode · phone, tablet & desktop browser controllers (9 portrait presets, iPad edge-grip anti-stretch, desktop keyboard & Web Gamepad API passthrough, 6-axis IMU, HD rumble, 8-player mixed play) · built-in third-party Joy-Con (L) fix</sub><br>
 <code>macOS · iPadOS · iOS · Android · Web</code><br><br>
 <a href="https://github.com/91vrvd/NX2Apple/releases/latest"><b>Downloads</b></a> · <a href="https://github.com/91vrvd/NX2Apple/blob/main/docs/FORK.md">Overview</a> · <a href="https://github.com/91vrvd/NX2Apple">Repo</a>
 </td>
@@ -71,7 +71,7 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/vibe-air-guitar/blob/main/README_EN.md"><b>Vibe Air Guitar</b></a><br>
-<sub>Camera hand-gesture chord switching & backing track experience</sub><br>
+<sub>Camera hand-gesture chord switching & backing track player</sub><br>
 <sub><b>Features:</b> MediaPipe 1–5 finger chord switching & fist mute · custom chords & ±6 semitone transpose · 12 sampled instruments · 9 arpeggios, 15 strumming rhythms & 14 drum grooves · mobile smooth/low-bandwidth mode with synth fallback · keyboard shortcuts · strictly local camera</sub><br>
 <code>Web</code><br><br>
 <a href="https://91vrvd.github.io/vibe-air-guitar/"><b>Live Demo</b></a> · <a href="https://github.com/91vrvd/vibe-air-guitar/blob/main/README_EN.md">Repo</a>
@@ -88,7 +88,7 @@ Building practical native apps and web tools across iOS, macOS, Windows, Android
 <td width="33%" valign="top">
 <a href="https://github.com/91vrvd/ucards-compare/blob/master/README_EN.md"><b>U Card Compare</b></a><br>
 <sub>Crypto payment card fee, cashback & eligibility comparison</sub><br>
-<sub><b>Features:</b> Side-by-side comparison of 10 major crypto cards · regional/KYC eligibility tags (ID/passport, address, phone, IP) · smart filters for availability, cashback, APY yield & virtual/physical cards · 6-section detail pages · responsive desktop table & mobile cards</sub><br>
+<sub><b>Features:</b> Side-by-side comparison of 10 major crypto cards · regional/KYC eligibility tags (ID/passport, address, phone, IP) · filters for availability, cashback, APY yield & virtual/physical cards · 6-section detail pages · responsive desktop table & mobile cards</sub><br>
 <code>Web</code><br><br>
 <a href="https://91vrvd.github.io/ucards-compare/"><b>Live Demo</b></a> · <a href="https://github.com/91vrvd/ucards-compare/blob/master/README_EN.md">Repo</a>
 </td>
