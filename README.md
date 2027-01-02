@@ -17,9 +17,9 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.4</sub><br>
+<a href="https://github.com/91vrvd/Coda"><b>Coda 7obu 增强版 · Apple</b></a> <sub>v1.7.5</sub><br>
 <sub>原生 iPhone / iPad / macOS 音乐客户端（基于 Wow-CaiCai/Coda）</sub><br>
-<sub><b>功能：</b>跨平台音乐社交（用户搜索/动态广场/主页/关注同步） · 跨平台缓存复用与批量「缓存转本地」 · 音源/歌词优选独立拖拽排序 · 全站 A–Z 字母索引 · 歌手艺术字 Logo/简介/最新发布 · 流程化 8 大分组设置与功能栏精简编辑 · iOS 控制中心与锁屏快捷推荐 · Folia 19 套动态歌词全屏 · macOS 桌面提速、歌词穿透、触控板微调、独立全屏空间与自定义下载目录 · 五模式播控与聚合漫游 · 48kHz K 歌与 AI 分轨 · 38 套音效/10 段 EQ · 多平台高清 MV · 车载蓝牙同步与 CarPlay · 5.1 全景声主唱还原 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
+<sub><b>功能：</b>内置在线 7obo影视（云端免重装更新、6 位码/120s 配对双向同步、横竖屏全屏锁定、长按 2× 加速、进度条画面预览与 6 平台弹幕） · 流式歌词作词作曲融合与 100% 直控设置搜索 · 跨平台音乐社交（用户搜索/动态广场/主页/关注同步） · 跨平台缓存复用与批量「缓存转本地」 · 音源/歌词优选独立拖拽排序 · 全站 A–Z 字母索引 · 歌手艺术字 Logo/简介/最新发布 · 流程化 8 大分组设置与功能栏精简编辑 · iOS 控制中心与锁屏快捷推荐 · Folia 19 套动态歌词全屏 · macOS 桌面提速、歌词穿透、触控板微调、独立全屏空间与自定义下载目录 · 五模式播控与聚合漫游 · 48kHz K 歌与 AI 分轨 · 38 套音效/10 段 EQ · 多平台高清 MV · 车载蓝牙同步与 CarPlay · 5.1 全景声主唱还原 · 云端双向同步 · 听歌报告 v2 · 免重登备份 · 跨端一起听</sub><br>
 <code>iOS · iPadOS · macOS</code><br><br>
 <a href="https://github.com/91vrvd/Coda#下载"><b>下载安装包</b></a> · <a href="https://github.com/91vrvd/Coda">仓库</a>
 </td>
